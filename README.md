@@ -120,21 +120,21 @@ contenedores para facilitar el uso del formulario.
 Formulario con sus valores iniciales y los extras
 deshabilitados.
 
-![Interfaz inicial](capturas/interfaz.PNG)
+![Interfaz inicial](captures/interfaz.PNG)
 
 ### Cálculo del pedido
 
 Resultado del pedido con el subtotal, descuento,
 recargo y total a pagar.
 
-![Resultado](capturas/resultado.PNG)
+![Resultado](captures/resultado.PNG)
 
 ### Validación de datos
 
 Mensaje que aparece cuando el usuario intenta
 calcular un pedido sin completar los datos.
 
-![Validación](capturas/validacion.PNG)
+![Validación](captures/validacion.PNG)
 
 ## 9. Tecnologías utilizadas
 
